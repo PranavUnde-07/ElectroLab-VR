@@ -1,0 +1,100 @@
+# ==========================================
+# GitHub Official Unity .gitignore Template
+# ==========================================
+
+# Unity-generated directories
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+[Ee]xportedObj/
+.utmp/
+
+# Unity crash reports and burst debug outputs
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+
+# Visual Studio / Rider / VSCode / MonoDevelop cache and project files
+.vs/
+.vscode/
+.idea/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS-generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+[Dd]esktop.ini
+
+# Build artifacts
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# ==========================================
+# ElectroLab Project-Specific Exclusions
+# ==========================================
+
+# Development backup folders and build archives
+Backups/
+APP/
+Assets/_Recovery/
+Assets/_Recovery.meta
+
+# Development-only screenshots and capture dumps
+Assets/Screenshots/
+Assets/Screenshots.meta
+/preview_*.png
+/Screenshot_*.png
+/TestCapture_*.png
+
+# Development backup scenes and sample scene
+Assets/Scenes/*Backup*.unity
+Assets/Scenes/*Backup*.unity.meta
+Assets/Scenes/SampleScene.unity
+Assets/Scenes/SampleScene.unity.meta
+
+# Development backup assets and manifests
+Assets/XR/Settings/*Backup*.asset
+Assets/XR/Settings/*Backup*.asset.meta
+Packages/manifest_backup_*.json
+ProjectSettings/*_Backup.asset
+
+# General backup extensions
+*.bak
+*.backup
+*.old
+
+# Security and Credentials
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+.env
+.env.*
